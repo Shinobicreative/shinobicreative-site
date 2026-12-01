@@ -162,3 +162,14 @@ img { max-width: 100%; height: auto; }
   .lang-switch { margin-left: 0; }
   .header-inner { padding: 14px 18px 10px; }
 }
+
+/* Year pulldown in the main nav (added 2026-12-01) */
+.site-nav .year-pulldown {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
